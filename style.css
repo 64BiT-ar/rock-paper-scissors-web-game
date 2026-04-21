@@ -1,0 +1,41 @@
+.container{
+    border: 2px solid black;
+    width: 60%;
+    height: 75vh;
+    margin: auto;
+    padding: 10px;
+}
+
+.title{
+    text-align: center;
+    /* border: 2px solid red; */
+    padding: 10px 0px;
+}
+
+.images{
+    /* border: 2px solid green; */
+    display: flex;
+    justify-content: center;
+    padding: 5px;
+}
+
+.images .img{
+    font-size: 6rem;
+    background-color: aqua;
+    margin: 0px 15px;
+    border-radius: 50%;
+    text-align: center;
+    /* cursor: pointer; */
+}
+
+.selects, .result, .scores{
+    /* border: 2px solid red; */
+    margin: 15px 0px;
+    font-size: 2rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: bold;
+}
